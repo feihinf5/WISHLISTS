@@ -16,8 +16,8 @@ Notes
   * https://www.denon.com/en-us/inside-denon/tech-stories/audyssey.html 
 * Wharfedale DX-3 HCP 5.1
   * https://www.wharfedale.co.uk/cdn/shop/files/DX-3-User-Manual_Online-241127_R6.pdf 
-* NAS SMR/CMR drive
-  * https://nascompares.com/answer/list-of-wd-cmr-and-smr-hard-drives-hdd/ 
 * TCL C7K tech spec
-  * https://www.tclsingapore.com/collections/google-tv/products/2025-new-tcl-c7k-4k-premium-qd-mini-led-tv-55-65-ai-smart-tvc7k 
+  * https://www.tclsingapore.com/collections/google-tv/products/2025-new-tcl-c7k-4k-premium-qd-mini-led-tv-55-65-ai-smart-tvc7k
+* Blu-ray drives
+  * https://forum.makemkv.com/forum/viewtopic.php?f=20&t=18747 
 
