@@ -7,4 +7,8 @@ Wish lists
 * さくら学院音楽室
   * https://www.sakuragakuin.jp/music/
 * ILCE-7SM3
-  * https://www.sony.com.my/interchangeable-lens-cameras/products/ilce-7sm3/spec 
+  * https://www.sony.com.my/interchangeable-lens-cameras/products/ilce-7sm3/spec
+ 
+Notes
+* WEB Manual INTEGRATED NETWORK AV RECEIVER AVR-X2800H AVR-X2800H DAB
+  * https://manuals.denon.com/AVRX2800H/EU/EN/index.php 
