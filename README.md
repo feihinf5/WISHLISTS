@@ -19,5 +19,16 @@ Notes
 * TCL C7K tech spec
   * https://www.tclsingapore.com/collections/google-tv/products/2025-new-tcl-c7k-4k-premium-qd-mini-led-tv-55-65-ai-smart-tvc7k
 * Blu-ray drives
-  * https://forum.makemkv.com/forum/viewtopic.php?f=20&t=18747 
+  * https://forum.makemkv.com/forum/viewtopic.php?f=20&t=18747
+* Asus EBG15 multiple WAN router
+  * https://www.asus.com/supportonly/ebg15/helpdesk_manual/ 
+* NETGEAR GS308 8-Port Gigabit Unmanaged Desktop Switch
+* Japan SIM
+  * https://www.hanacell.com/japan/ 
+* Audio Technica AT-LP5X
+  * https://www.audio-technica.com/en-sea/at-lp5x
+  * https://docs.audio-technica.com/eu/AT-LP5X_UM_162501850_V1_EN_web_190927.pdf 
+* Linksys EA7500
+  * https://downloads.linksys.com/support/assets/userguide/EA7500v3%20USER%20GUIDE%20INTL_RevB02.pdf 
+
 
